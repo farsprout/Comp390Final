@@ -1,0 +1,29 @@
+SpotifyUI
+Project Overview
+A JavaFX desktop application designed to interact
+with Spotify and provide a graphical music experience.
+
+Current Features
+JavaFX interface with four separate screens.
+Login functionality using locally stored credentials.
+Spotify API integration using Java HttpClient.
+Spotify application authentication using Client Credentials.
+Initial implementation of playlist retrieval.
+
+Technologies
+Java
+JavaFX
+Spotify Web API
+Java HttpClient
+NetBeans IDE
+
+Current Limitations
+Personal playlist retrieval requires OAuth user authorization.
+UI screens are not yet fully connected to backend functionality.
+Additional API integration and JSON parsing remain in development.
+
+Future Development
+Implement OAuth Authorization Code with PKCE.
+Connect JavaFX screens to Spotify API responses.
+Display playlists, artists, albums, and tracks.
+Improve application data handling and persistence.
